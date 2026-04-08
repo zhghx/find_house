@@ -65,7 +65,7 @@ pycparser==3.0
 pydantic==2.12.5
 pydantic_core==2.41.5
 pyee==13.0.0
-Pygments==2.19.2
+Pygments==2.20.0
 pyOpenSSL==25.3.0
 python-dotenv==1.2.1
 PyYAML==6.0.3
