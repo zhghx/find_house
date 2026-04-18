@@ -51,7 +51,7 @@ MarkupSafe==3.0.3
 mdurl==0.1.2
 multidict==6.7.0
 networkx
-nltk==3.9.2
+nltk==3.9.4
 numpy
 openai==2.15.0
 packaging==26.0
